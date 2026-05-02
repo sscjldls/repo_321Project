@@ -1,0 +1,872 @@
+#! /c/iverilog/bin/vvp
+:ivl_version "0.9.7 " "(v0_9_7)";
+:vpi_time_precision - 12;
+:vpi_module "system";
+:vpi_module "v2005_math";
+:vpi_module "va_math";
+S_011EE398 .scope module, "idu_tb" "idu_tb" 2 3;
+ .timescale -9 -12;
+v012470A0_0 .net "inst_exp", 31 0, v01247888_0; 1 drivers
+v01247360_0 .var "inst_word", 31 0;
+v012476D0_0 .net "pc_inc", 2 0, v01247048_0; 1 drivers
+S_011ED7E8 .scope module, "dut" "idu" 2 9, 3 5, S_011EE398;
+ .timescale 0 0;
+v011E3E20_0 .net *"_s102", 1 0, C4<00>; 1 drivers
+v011E3FD8_0 .net *"_s104", 11 0, L_0124D780; 1 drivers
+v012460F0_0 .net *"_s106", 4 0, C4<00010>; 1 drivers
+v012462A8_0 .net *"_s108", 2 0, C4<000>; 1 drivers
+v01246568_0 .net *"_s110", 6 0, C4<0010011>; 1 drivers
+v01246358_0 .net *"_s117", 0 0, L_0124D410; 1 drivers
+v01246AE8_0 .net *"_s12", 6 0, C4<0000000>; 1 drivers
+v01246778_0 .net *"_s121", 0 0, L_0124CF40; 1 drivers
+v012469E0_0 .net *"_s125", 1 0, L_0124C860; 1 drivers
+v01246460_0 .net *"_s129", 0 0, L_0124CE90; 1 drivers
+v01246300_0 .net *"_s133", 0 0, L_0124CD30; 1 drivers
+v012464B8_0 .net *"_s137", 0 0, L_0124CA70; 1 drivers
+v01246A38_0 .net *"_s14", 4 0, C4<00000>; 1 drivers
+v01246828_0 .net *"_s141", 0 0, L_0124D308; 1 drivers
+v01246A90_0 .net *"_s145", 2 0, L_0124C910; 1 drivers
+v01246250_0 .net *"_s16", 2 0, C4<000>; 1 drivers
+v012467D0_0 .net *"_s18", 6 0, C4<0110011>; 1 drivers
+v01246880_0 .net *"_s26", 6 0, C4<0000000>; 1 drivers
+v012463B0_0 .net *"_s28", 2 0, C4<000>; 1 drivers
+v01246510_0 .net *"_s3", 1 0, L_01247410; 1 drivers
+v01246040_0 .net *"_s30", 6 0, C4<0110011>; 1 drivers
+v01246148_0 .net *"_s37", 1 0, L_01247D58; 1 drivers
+v01246098_0 .net *"_s39", 0 0, L_01247E08; 1 drivers
+v012461A0_0 .net *"_s4", 1 0, C4<11>; 1 drivers
+v012461F8_0 .net *"_s41", 2 0, L_01247BA0; 1 drivers
+v012465C0_0 .net *"_s42", 1 0, C4<00>; 1 drivers
+v01246618_0 .net *"_s46", 3 0, C4<0000>; 1 drivers
+v012468D8_0 .net *"_s48", 11 0, L_01247C50; 1 drivers
+v01246670_0 .net *"_s50", 4 0, C4<00010>; 1 drivers
+v012466C8_0 .net *"_s52", 2 0, C4<010>; 1 drivers
+v01246720_0 .net *"_s54", 6 0, C4<0000011>; 1 drivers
+v01246408_0 .net *"_s61", 1 0, L_01247D00; 1 drivers
+v01246930_0 .net *"_s63", 3 0, L_01247B48; 1 drivers
+v01246988_0 .net *"_s64", 1 0, C4<00>; 1 drivers
+v01246CF8_0 .net *"_s68", 3 0, C4<0000>; 1 drivers
+v01246D50_0 .net *"_s71", 2 0, L_01247EB8; 1 drivers
+v01246B40_0 .net *"_s72", 6 0, L_01247F68; 1 drivers
+v01246E00_0 .net *"_s74", 4 0, C4<00010>; 1 drivers
+v01246BF0_0 .net *"_s76", 2 0, C4<010>; 1 drivers
+v01246B98_0 .net *"_s79", 4 0, L_0124D7D8; 1 drivers
+v01246E58_0 .net *"_s80", 6 0, C4<0100011>; 1 drivers
+v01246DA8_0 .net *"_s84", 1 0, C4<01>; 1 drivers
+v01246EB0_0 .net *"_s87", 2 0, L_0124D5C8; 1 drivers
+v01246FB8_0 .net *"_s91", 3 0, L_0124D620; 1 drivers
+v01246C48_0 .net *"_s93", 1 0, L_0124D678; 1 drivers
+v01246CA0_0 .net *"_s95", 0 0, L_0124D4C0; 1 drivers
+v01246F08_0 .net *"_s97", 0 0, L_0124D518; 1 drivers
+v01246F60_0 .net *"_s98", 1 0, C4<00>; 1 drivers
+v01247728_0 .net "cadd_exp", 31 0, L_01247CA8; 1 drivers
+v012471A8_0 .net "cadd_rd", 4 0, L_012474C0; 1 drivers
+v01247AF0_0 .net "cadd_rs2", 4 0, L_01247518; 1 drivers
+v012478E0_0 .net "caddi4spn_exp", 31 0, L_0124D6D0; 1 drivers
+v012475C8_0 .net "caddi4spn_imm", 9 0, L_0124D728; 1 drivers
+v012479E8_0 .net "caddi4spn_rd", 4 0, L_0124D570; 1 drivers
+RS_01214E84/0/0 .resolv tri, L_0124D360, L_0124D468, L_0124CAC8, L_0124CB78;
+RS_01214E84/0/4 .resolv tri, L_0124D048, L_0124CC80, L_0124CFF0, L_0124D0A0;
+RS_01214E84 .resolv tri, RS_01214E84/0/0, RS_01214E84/0/4, C4<zzzzzzzzzzz>, C4<zzzzzzzzzzz>;
+v012472B0_0 .net8 "cj_off", 11 1, RS_01214E84; 8 drivers
+v01247200_0 .net "clwsp_exp", 31 0, L_01247E60; 1 drivers
+v01247620_0 .net "clwsp_off", 7 0, L_01247DB0; 1 drivers
+v01247830_0 .net "clwsp_rd", 4 0, L_01247BF8; 1 drivers
+v012470F8_0 .net "cmv_exp", 31 0, L_01247308; 1 drivers
+v01247A40_0 .net "cmv_rd", 4 0, L_01247258; 1 drivers
+v01247780_0 .net "cmv_rs2", 4 0, L_012473B8; 1 drivers
+v01247A98_0 .net "cswsp_exp", 31 0, L_0124D3B8; 1 drivers
+v01247570_0 .net "cswsp_off", 7 0, L_01247F10; 1 drivers
+v01247678_0 .net "cswsp_rs2", 4 0, L_01247FC0; 1 drivers
+v012477D8_0 .net "input_low", 15 0, L_01247990; 1 drivers
+v01247888_0 .var "inst_exp", 31 0;
+v01247938_0 .net "inst_word", 31 0, v01247360_0; 1 drivers
+v01247468_0 .net "is_32bit", 0 0, L_01247150; 1 drivers
+v01247048_0 .var "pc_inc", 2 0;
+E_011E52E8/0 .event edge, v01247468_0, v01247938_0, v012477D8_0, v012472B0_0;
+E_011E52E8/1 .event edge, v012478E0_0, v012470F8_0, v01247728_0, v01247200_0;
+E_011E52E8/2 .event edge, v01247A98_0;
+E_011E52E8 .event/or E_011E52E8/0, E_011E52E8/1, E_011E52E8/2;
+L_01247990 .part v01247360_0, 0, 16;
+L_01247410 .part L_01247990, 0, 2;
+L_01247150 .cmp/eq 2, L_01247410, C4<11>;
+L_01247258 .part L_01247990, 7, 5;
+L_012473B8 .part L_01247990, 2, 5;
+LS_01247308_0_0 .concat [ 7 5 3 5], C4<0110011>, L_01247258, C4<000>, C4<00000>;
+LS_01247308_0_4 .concat [ 5 7 0 0], L_012473B8, C4<0000000>;
+L_01247308 .concat [ 20 12 0 0], LS_01247308_0_0, LS_01247308_0_4;
+L_012474C0 .part L_01247990, 7, 5;
+L_01247518 .part L_01247990, 2, 5;
+LS_01247CA8_0_0 .concat [ 7 5 3 5], C4<0110011>, L_012474C0, C4<000>, L_012474C0;
+LS_01247CA8_0_4 .concat [ 5 7 0 0], L_01247518, C4<0000000>;
+L_01247CA8 .concat [ 20 12 0 0], LS_01247CA8_0_0, LS_01247CA8_0_4;
+L_01247BF8 .part L_01247990, 7, 5;
+L_01247D58 .part L_01247990, 2, 2;
+L_01247E08 .part L_01247990, 12, 1;
+L_01247BA0 .part L_01247990, 4, 3;
+L_01247DB0 .concat [ 2 3 1 2], C4<00>, L_01247BA0, L_01247E08, L_01247D58;
+L_01247C50 .concat [ 8 4 0 0], L_01247DB0, C4<0000>;
+LS_01247E60_0_0 .concat [ 7 5 3 5], C4<0000011>, L_01247BF8, C4<010>, C4<00010>;
+LS_01247E60_0_4 .concat [ 12 0 0 0], L_01247C50;
+L_01247E60 .concat [ 20 12 0 0], LS_01247E60_0_0, LS_01247E60_0_4;
+L_01247FC0 .part L_01247990, 2, 5;
+L_01247D00 .part L_01247990, 7, 2;
+L_01247B48 .part L_01247990, 9, 4;
+L_01247F10 .concat [ 2 4 2 0], C4<00>, L_01247B48, L_01247D00;
+L_01247EB8 .part L_01247F10, 5, 3;
+L_01247F68 .concat [ 3 4 0 0], L_01247EB8, C4<0000>;
+L_0124D7D8 .part L_01247F10, 0, 5;
+LS_0124D3B8_0_0 .concat [ 7 5 3 5], C4<0100011>, L_0124D7D8, C4<010>, C4<00010>;
+LS_0124D3B8_0_4 .concat [ 5 7 0 0], L_01247FC0, L_01247F68;
+L_0124D3B8 .concat [ 20 12 0 0], LS_0124D3B8_0_0, LS_0124D3B8_0_4;
+L_0124D5C8 .part L_01247990, 2, 3;
+L_0124D570 .concat [ 3 2 0 0], L_0124D5C8, C4<01>;
+L_0124D620 .part L_01247990, 7, 4;
+L_0124D678 .part L_01247990, 11, 2;
+L_0124D4C0 .part L_01247990, 5, 1;
+L_0124D518 .part L_01247990, 6, 1;
+LS_0124D728_0_0 .concat [ 2 1 1 2], C4<00>, L_0124D518, L_0124D4C0, L_0124D678;
+LS_0124D728_0_4 .concat [ 4 0 0 0], L_0124D620;
+L_0124D728 .concat [ 6 4 0 0], LS_0124D728_0_0, LS_0124D728_0_4;
+L_0124D780 .concat [ 10 2 0 0], L_0124D728, C4<00>;
+LS_0124D6D0_0_0 .concat [ 7 5 3 5], C4<0010011>, L_0124D570, C4<000>, C4<00010>;
+LS_0124D6D0_0_4 .concat [ 12 0 0 0], L_0124D780;
+L_0124D6D0 .concat [ 20 12 0 0], LS_0124D6D0_0_0, LS_0124D6D0_0_4;
+L_0124D360 .part/pv L_0124D410, 10, 1, 11;
+L_0124D410 .part L_01247990, 12, 1;
+L_0124D468 .part/pv L_0124CF40, 9, 1, 11;
+L_0124CF40 .part L_01247990, 8, 1;
+L_0124CAC8 .part/pv L_0124C860, 7, 2, 11;
+L_0124C860 .part L_01247990, 9, 2;
+L_0124CB78 .part/pv L_0124CE90, 6, 1, 11;
+L_0124CE90 .part L_01247990, 6, 1;
+L_0124D048 .part/pv L_0124CD30, 5, 1, 11;
+L_0124CD30 .part L_01247990, 7, 1;
+L_0124CC80 .part/pv L_0124CA70, 4, 1, 11;
+L_0124CA70 .part L_01247990, 2, 1;
+L_0124CFF0 .part/pv L_0124D308, 3, 1, 11;
+L_0124D308 .part L_01247990, 11, 1;
+L_0124D0A0 .part/pv L_0124C910, 0, 3, 11;
+L_0124C910 .part L_01247990, 3, 3;
+    .scope S_011ED7E8;
+T_0 ;
+    %wait E_011E52E8;
+    %load/v 8, v01247468_0, 1;
+    %jmp/0xz  T_0.0, 8;
+    %load/v 8, v01247938_0, 32;
+    %set/v v01247888_0, 8, 32;
+    %movi 8, 4, 3;
+    %set/v v01247048_0, 8, 3;
+    %jmp T_0.1;
+T_0.0 ;
+    %movi 8, 2, 3;
+    %set/v v01247048_0, 8, 3;
+    %load/v 8, v012477D8_0, 2; Select 2 out of 16 bits
+    %ix/load 1, 13, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.2, 4;
+    %load/x1p 13, v012477D8_0, 3;
+    %jmp T_0.3;
+T_0.2 ;
+    %mov 13, 2, 3;
+T_0.3 ;
+    %mov 10, 13, 3; Move signal select into place
+    %movi 13, 1, 5;
+    %cmp/z 8, 13, 5;
+    %jmp/1 T_0.4, 4;
+    %movi 13, 9, 5;
+    %cmp/z 8, 13, 5;
+    %jmp/1 T_0.5, 4;
+    %movi 13, 8, 5;
+    %cmp/z 8, 13, 5;
+    %jmp/1 T_0.6, 4;
+    %movi 13, 24, 5;
+    %cmp/z 8, 13, 5;
+    %jmp/1 T_0.7, 4;
+    %movi 13, 21, 5;
+    %cmp/z 8, 13, 5;
+    %jmp/1 T_0.8, 4;
+    %movi 13, 25, 5;
+    %cmp/z 8, 13, 5;
+    %jmp/1 T_0.9, 4;
+    %cmp/z 8, 0, 5;
+    %jmp/1 T_0.10, 4;
+    %movi 13, 18, 5;
+    %cmp/z 8, 13, 5;
+    %jmp/1 T_0.11, 4;
+    %movi 13, 10, 5;
+    %cmp/z 8, 13, 5;
+    %jmp/1 T_0.12, 4;
+    %movi 13, 26, 5;
+    %cmp/z 8, 13, 5;
+    %jmp/1 T_0.13, 4;
+    %movi 8, 19, 32;
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.15;
+T_0.4 ;
+    %movi 40, 19, 7;
+    %mov 8, 40, 7;
+    %ix/load 1, 7, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.16, 4;
+    %load/x1p 47, v012477D8_0, 5;
+    %jmp T_0.17;
+T_0.16 ;
+    %mov 47, 2, 5;
+T_0.17 ;
+    %mov 15, 47, 5; Move signal select into place
+    %mov 20, 0, 3;
+    %ix/load 1, 7, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.18, 4;
+    %load/x1p 47, v012477D8_0, 5;
+    %jmp T_0.19;
+T_0.18 ;
+    %mov 47, 2, 5;
+T_0.19 ;
+    %mov 23, 47, 5; Move signal select into place
+    %ix/load 1, 2, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.20, 4;
+    %load/x1p 59, v012477D8_0, 5;
+    %jmp T_0.21;
+T_0.20 ;
+    %mov 59, 2, 5;
+T_0.21 ;
+    %mov 47, 59, 5; Move signal select into place
+    %ix/load 1, 12, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.22, 4;
+    %load/x1p 59, v012477D8_0, 1;
+    %jmp T_0.23;
+T_0.22 ;
+    %mov 59, 2, 1;
+T_0.23 ;
+    %mov 52, 59, 1; Move signal select into place
+    %ix/load 1, 12, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.24, 4;
+    %load/x1p 65, v012477D8_0, 1;
+    %jmp T_0.25;
+T_0.24 ;
+    %mov 65, 2, 1;
+T_0.25 ;
+    %mov 59, 65, 1; Move signal select into place
+    %mov 64, 59, 1; Repetition 6
+    %mov 63, 59, 1; Repetition 5
+    %mov 62, 59, 1; Repetition 4
+    %mov 61, 59, 1; Repetition 3
+    %mov 60, 59, 1; Repetition 2
+    %mov 53, 59, 6;
+    %mov 28, 47, 12;
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.15;
+T_0.5 ;
+    %movi 40, 19, 7;
+    %mov 8, 40, 7;
+    %ix/load 1, 7, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.26, 4;
+    %load/x1p 47, v012477D8_0, 5;
+    %jmp T_0.27;
+T_0.26 ;
+    %mov 47, 2, 5;
+T_0.27 ;
+    %mov 15, 47, 5; Move signal select into place
+    %mov 20, 0, 3;
+    %mov 23, 0, 5;
+    %ix/load 1, 2, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.28, 4;
+    %load/x1p 59, v012477D8_0, 5;
+    %jmp T_0.29;
+T_0.28 ;
+    %mov 59, 2, 5;
+T_0.29 ;
+    %mov 47, 59, 5; Move signal select into place
+    %ix/load 1, 12, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.30, 4;
+    %load/x1p 66, v012477D8_0, 1;
+    %jmp T_0.31;
+T_0.30 ;
+    %mov 66, 2, 1;
+T_0.31 ;
+    %mov 59, 66, 1; Move signal select into place
+    %mov 65, 59, 1; Repetition 7
+    %mov 64, 59, 1; Repetition 6
+    %mov 63, 59, 1; Repetition 5
+    %mov 62, 59, 1; Repetition 4
+    %mov 61, 59, 1; Repetition 3
+    %mov 60, 59, 1; Repetition 2
+    %mov 52, 59, 7;
+    %mov 28, 47, 12;
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.15;
+T_0.6 ;
+    %movi 40, 3, 7;
+    %mov 8, 40, 7;
+    %ix/load 1, 2, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.32, 4;
+    %load/x1p 47, v012477D8_0, 3;
+    %jmp T_0.33;
+T_0.32 ;
+    %mov 47, 2, 3;
+T_0.33 ;
+    %mov 15, 47, 3; Move signal select into place
+    %movi 47, 1, 2;
+    %mov 18, 47, 2;
+    %movi 49, 2, 3;
+    %mov 20, 49, 3;
+    %ix/load 1, 7, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.34, 4;
+    %load/x1p 52, v012477D8_0, 3;
+    %jmp T_0.35;
+T_0.34 ;
+    %mov 52, 2, 3;
+T_0.35 ;
+    %mov 23, 52, 3; Move signal select into place
+    %mov 26, 47, 2; Reuse calculated expression.
+    %mov 28, 0, 2;
+    %ix/load 1, 6, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.36, 4;
+    %load/x1p 52, v012477D8_0, 1;
+    %jmp T_0.37;
+T_0.36 ;
+    %mov 52, 2, 1;
+T_0.37 ;
+    %mov 30, 52, 1; Move signal select into place
+    %ix/load 1, 10, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.38, 4;
+    %load/x1p 52, v012477D8_0, 3;
+    %jmp T_0.39;
+T_0.38 ;
+    %mov 52, 2, 3;
+T_0.39 ;
+    %mov 31, 52, 3; Move signal select into place
+    %ix/load 1, 5, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.40, 4;
+    %load/x1p 52, v012477D8_0, 1;
+    %jmp T_0.41;
+T_0.40 ;
+    %mov 52, 2, 1;
+T_0.41 ;
+    %mov 34, 52, 1; Move signal select into place
+    %mov 35, 0, 5;
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.15;
+T_0.7 ;
+    %movi 40, 35, 7;
+    %mov 8, 40, 7;
+    %mov 15, 0, 2;
+    %ix/load 1, 6, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.42, 4;
+    %load/x1p 47, v012477D8_0, 1;
+    %jmp T_0.43;
+T_0.42 ;
+    %mov 47, 2, 1;
+T_0.43 ;
+    %mov 17, 47, 1; Move signal select into place
+    %ix/load 1, 10, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.44, 4;
+    %load/x1p 47, v012477D8_0, 2;
+    %jmp T_0.45;
+T_0.44 ;
+    %mov 47, 2, 2;
+T_0.45 ;
+    %mov 18, 47, 2; Move signal select into place
+    %movi 47, 2, 3;
+    %mov 20, 47, 3;
+    %ix/load 1, 7, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.46, 4;
+    %load/x1p 55, v012477D8_0, 3;
+    %jmp T_0.47;
+T_0.46 ;
+    %mov 55, 2, 3;
+T_0.47 ;
+    %mov 50, 55, 3; Move signal select into place
+    %movi 55, 1, 2;
+    %mov 53, 55, 2;
+    %mov 23, 50, 5;
+    %ix/load 1, 2, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.48, 4;
+    %load/x1p 57, v012477D8_0, 3;
+    %jmp T_0.49;
+T_0.48 ;
+    %mov 57, 2, 3;
+T_0.49 ;
+    %mov 50, 57, 3; Move signal select into place
+    %mov 53, 55, 2; Reuse calculated expression.
+    %mov 28, 50, 5;
+    %ix/load 1, 12, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.50, 4;
+    %load/x1p 50, v012477D8_0, 1;
+    %jmp T_0.51;
+T_0.50 ;
+    %mov 50, 2, 1;
+T_0.51 ;
+    %mov 33, 50, 1; Move signal select into place
+    %ix/load 1, 5, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.52, 4;
+    %load/x1p 50, v012477D8_0, 1;
+    %jmp T_0.53;
+T_0.52 ;
+    %mov 50, 2, 1;
+T_0.53 ;
+    %mov 34, 50, 1; Move signal select into place
+    %mov 35, 0, 5;
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.15;
+T_0.8 ;
+    %movi 40, 111, 7;
+    %mov 8, 40, 7;
+    %mov 15, 0, 5;
+    %ix/load 1, 10, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.54, 4;
+    %load/x1p 55, v012472B0_0, 1;
+    %jmp T_0.55;
+T_0.54 ;
+    %mov 55, 2, 1;
+T_0.55 ;
+    %mov 47, 55, 1; Move signal select into place
+    %mov 54, 47, 1; Repetition 8
+    %mov 53, 47, 1; Repetition 7
+    %mov 52, 47, 1; Repetition 6
+    %mov 51, 47, 1; Repetition 5
+    %mov 50, 47, 1; Repetition 4
+    %mov 49, 47, 1; Repetition 3
+    %mov 48, 47, 1; Repetition 2
+    %mov 20, 47, 8;
+    %ix/load 1, 10, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.56, 4;
+    %load/x1p 47, v012472B0_0, 1;
+    %jmp T_0.57;
+T_0.56 ;
+    %mov 47, 2, 1;
+T_0.57 ;
+    %mov 28, 47, 1; Move signal select into place
+    %load/v 29, v012472B0_0, 10; Select 10 out of 11 bits
+    %ix/load 1, 10, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.58, 4;
+    %load/x1p 47, v012472B0_0, 1;
+    %jmp T_0.59;
+T_0.58 ;
+    %mov 47, 2, 1;
+T_0.59 ;
+    %mov 39, 47, 1; Move signal select into place
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.15;
+T_0.9 ;
+    %movi 40, 99, 7;
+    %mov 8, 40, 7;
+    %ix/load 1, 12, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.60, 4;
+    %load/x1p 47, v012477D8_0, 1;
+    %jmp T_0.61;
+T_0.60 ;
+    %mov 47, 2, 1;
+T_0.61 ;
+    %mov 15, 47, 1; Move signal select into place
+    %ix/load 1, 3, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.62, 4;
+    %load/x1p 47, v012477D8_0, 1;
+    %jmp T_0.63;
+T_0.62 ;
+    %mov 47, 2, 1;
+T_0.63 ;
+    %mov 16, 47, 1; Move signal select into place
+    %ix/load 1, 4, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.64, 4;
+    %load/x1p 47, v012477D8_0, 1;
+    %jmp T_0.65;
+T_0.64 ;
+    %mov 47, 2, 1;
+T_0.65 ;
+    %mov 17, 47, 1; Move signal select into place
+    %ix/load 1, 10, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.66, 4;
+    %load/x1p 47, v012477D8_0, 1;
+    %jmp T_0.67;
+T_0.66 ;
+    %mov 47, 2, 1;
+T_0.67 ;
+    %mov 18, 47, 1; Move signal select into place
+    %ix/load 1, 11, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.68, 4;
+    %load/x1p 47, v012477D8_0, 1;
+    %jmp T_0.69;
+T_0.68 ;
+    %mov 47, 2, 1;
+T_0.69 ;
+    %mov 19, 47, 1; Move signal select into place
+    %mov 20, 0, 3;
+    %ix/load 1, 7, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.70, 4;
+    %load/x1p 47, v012477D8_0, 3;
+    %jmp T_0.71;
+T_0.70 ;
+    %mov 47, 2, 3;
+T_0.71 ;
+    %mov 23, 47, 3; Move signal select into place
+    %movi 47, 1, 2;
+    %mov 26, 47, 2;
+    %mov 28, 0, 5;
+    %ix/load 1, 2, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.72, 4;
+    %load/x1p 49, v012477D8_0, 1;
+    %jmp T_0.73;
+T_0.72 ;
+    %mov 49, 2, 1;
+T_0.73 ;
+    %mov 33, 49, 1; Move signal select into place
+    %ix/load 1, 5, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.74, 4;
+    %load/x1p 49, v012477D8_0, 1;
+    %jmp T_0.75;
+T_0.74 ;
+    %mov 49, 2, 1;
+T_0.75 ;
+    %mov 34, 49, 1; Move signal select into place
+    %ix/load 1, 6, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.76, 4;
+    %load/x1p 49, v012477D8_0, 1;
+    %jmp T_0.77;
+T_0.76 ;
+    %mov 49, 2, 1;
+T_0.77 ;
+    %mov 35, 49, 1; Move signal select into place
+    %ix/load 1, 12, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.78, 4;
+    %load/x1p 49, v012477D8_0, 1;
+    %jmp T_0.79;
+T_0.78 ;
+    %mov 49, 2, 1;
+T_0.79 ;
+    %mov 36, 49, 1; Move signal select into place
+    %ix/load 1, 12, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.80, 4;
+    %load/x1p 49, v012477D8_0, 1;
+    %jmp T_0.81;
+T_0.80 ;
+    %mov 49, 2, 1;
+T_0.81 ;
+    %mov 37, 49, 1; Move signal select into place
+    %ix/load 1, 12, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.82, 4;
+    %load/x1p 49, v012477D8_0, 1;
+    %jmp T_0.83;
+T_0.82 ;
+    %mov 49, 2, 1;
+T_0.83 ;
+    %mov 38, 49, 1; Move signal select into place
+    %ix/load 1, 12, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.84, 4;
+    %load/x1p 49, v012477D8_0, 1;
+    %jmp T_0.85;
+T_0.84 ;
+    %mov 49, 2, 1;
+T_0.85 ;
+    %mov 39, 49, 1; Move signal select into place
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.15;
+T_0.10 ;
+    %ix/load 1, 5, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.86, 4;
+    %load/x1p 8, v012477D8_0, 8;
+    %jmp T_0.87;
+T_0.86 ;
+    %mov 8, 2, 8;
+T_0.87 ;
+; Save base=8 wid=8 in lookaside.
+    %cmpi/u 8, 0, 8;
+    %jmp/0xz  T_0.88, 4;
+    %movi 8, 19, 32;
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.89;
+T_0.88 ;
+    %load/v 8, v012478E0_0, 32;
+    %set/v v01247888_0, 8, 32;
+T_0.89 ;
+    %jmp T_0.15;
+T_0.11 ;
+    %ix/load 1, 12, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.90, 4;
+    %load/x1p 8, v012477D8_0, 1;
+    %jmp T_0.91;
+T_0.90 ;
+    %mov 8, 2, 1;
+T_0.91 ;
+; Save base=8 wid=1 in lookaside.
+    %cmpi/u 8, 0, 1;
+    %mov 8, 4, 1;
+    %ix/load 1, 2, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.92, 4;
+    %load/x1p 9, v012477D8_0, 5;
+    %jmp T_0.93;
+T_0.92 ;
+    %mov 9, 2, 5;
+T_0.93 ;
+; Save base=9 wid=5 in lookaside.
+    %cmpi/u 9, 0, 5;
+    %inv 4, 1;
+    %mov 9, 4, 1;
+    %and 8, 9, 1;
+    %jmp/0xz  T_0.94, 8;
+    %load/v 8, v012470F8_0, 32;
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.95;
+T_0.94 ;
+    %ix/load 1, 12, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.96, 4;
+    %load/x1p 8, v012477D8_0, 1;
+    %jmp T_0.97;
+T_0.96 ;
+    %mov 8, 2, 1;
+T_0.97 ;
+; Save base=8 wid=1 in lookaside.
+    %ix/load 1, 2, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.98, 4;
+    %load/x1p 9, v012477D8_0, 5;
+    %jmp T_0.99;
+T_0.98 ;
+    %mov 9, 2, 5;
+T_0.99 ;
+; Save base=9 wid=5 in lookaside.
+    %cmpi/u 9, 0, 5;
+    %inv 4, 1;
+    %mov 9, 4, 1;
+    %and 8, 9, 1;
+    %ix/load 1, 7, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.100, 4;
+    %load/x1p 9, v012477D8_0, 5;
+    %jmp T_0.101;
+T_0.100 ;
+    %mov 9, 2, 5;
+T_0.101 ;
+; Save base=9 wid=5 in lookaside.
+    %cmpi/u 9, 0, 5;
+    %inv 4, 1;
+    %mov 9, 4, 1;
+    %and 8, 9, 1;
+    %jmp/0xz  T_0.102, 8;
+    %load/v 8, v01247728_0, 32;
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.103;
+T_0.102 ;
+    %movi 8, 19, 32;
+    %set/v v01247888_0, 8, 32;
+T_0.103 ;
+T_0.95 ;
+    %jmp T_0.15;
+T_0.12 ;
+    %ix/load 1, 7, 0;
+    %mov 4, 0, 1;
+    %jmp/1 T_0.104, 4;
+    %load/x1p 8, v012477D8_0, 5;
+    %jmp T_0.105;
+T_0.104 ;
+    %mov 8, 2, 5;
+T_0.105 ;
+; Save base=8 wid=5 in lookaside.
+    %cmpi/u 8, 0, 5;
+    %jmp/0xz  T_0.106, 4;
+    %movi 8, 19, 32;
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.107;
+T_0.106 ;
+    %load/v 8, v01247200_0, 32;
+    %set/v v01247888_0, 8, 32;
+T_0.107 ;
+    %jmp T_0.15;
+T_0.13 ;
+    %load/v 8, v01247A98_0, 32;
+    %set/v v01247888_0, 8, 32;
+    %jmp T_0.15;
+T_0.15 ;
+T_0.1 ;
+    %jmp T_0;
+    .thread T_0, $push;
+    .scope S_011EE398;
+T_1 ;
+    %vpi_call 2 16 "$dumpfile", "idu_tb.vcd";
+    %vpi_call 2 17 "$dumpvars", 1'sb0, S_011EE398;
+    %vpi_call 2 19 "$display", "Starting with 32 bit instructions: \012";
+    %movi 8, 5243027, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 25 "$display", "C.ADDI: inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 73987, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 31 "$display", "C.LW: inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 33 "$display", "\012 Yvan Testbenching: C.ADDI";
+    %movi 8, 133, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 40 "$display", "C.ADDI x1, 1 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 4477, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 47 "$display", "C.ADDI x2, -1 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 1, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 53 "$display", "C.NOP goes to NOP inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 55 "$display", "\012 Yvan Testbenching: C.LW";
+    %movi 8, 16384, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 63 "$display", "C.LW x8, 0(x8) inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 16452, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 72 "$display", "C.LW x9, 4(x8) inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 74 "$display", "\012 Yvan Testbenching: C.BEQZ";
+    %movi 8, 49161, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 82 "$display", "C.BEQZ x8, +2 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 56573, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 90 "$display", "C.BEQZ x9, -2 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 93 "$display", "\012 Rayen Testbenching: C.LI";
+    %movi 8, 16517, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 99 "$display", "C.LI x1, +1 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 20977, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 106 "$display", "C.LI x3, -4 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 108 "$display", "\012 Rayen Testbenching: C.SW";
+    %movi 8, 49152, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 115 "$display", "C.SW x8, 0(x8) inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 49220, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 123 "$display", "C.SW x9, 4(x8) inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 125 "$display", "\012 Rayen Testbenching: C.J";
+    %movi 8, 40969, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 133 "$display", "C.J +2 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 49149, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 141 "$display", "C.J -2 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 144 "$display", "\012 Saad Testbenching: C.MV";
+    %movi 8, 32906, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 151 "$display", "C.MV x1, x2 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 33170, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 158 "$display", "C.MV x3, x4 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 160 "$display", "\012 Saad Testbenching: C.ADD";
+    %movi 8, 37002, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 167 "$display", "C.ADD x1, x2 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 169 "$display", "\012 Saad Testbenching: C.LWSP";
+    %movi 8, 16514, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 176 "$display", "C.LWSP x1, 0(sp) inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 16530, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 184 "$display", "C.LWSP x1, 4(sp) inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 16386, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 190 "$display", "C.LWSP rd=0 (reserved) goes to NOP inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 192 "$display", "\012 Saad Testbenching: C.SWSP";
+    %movi 8, 49158, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 199 "$display", "C.SWSP x1, 0(sp) inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 201 "$display", "\012 Saad Testbenching: C.ADDI4SPN";
+    %movi 8, 64, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 209 "$display", "C.ADDI4SPN x8, sp, 4 inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %set/v v01247360_0, 0, 32;
+    %delay 10000, 0;
+    %vpi_call 2 215 "$display", "C.ADDI4SPN nzuimm=0 (reserved) goes to NOP inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 219 "$display", "\012 Unsupported RVC go to NOP";
+    %movi 8, 134, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 226 "$display", "C.SLLI (unsupported) goes to NOP inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %movi 8, 35941, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %vpi_call 2 233 "$display", "Unsupported RVC goes to NOP inst_exp=%08h, pc_inc=%03b", v012470A0_0, v012476D0_0;
+    %vpi_call 2 235 "$display", "\012 Mixed Sequence pc_inc check";
+    %movi 8, 133, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %load/v 8, v012476D0_0, 3;
+    %cmpi/u 8, 2, 3;
+    %jmp/0xz  T_1.0, 6;
+    %vpi_call 2 240 "$display", "PASS | Mixed: compressed has pc_inc=2";
+    %jmp T_1.1;
+T_1.0 ;
+    %vpi_call 2 242 "$display", "FAIL | Mixed: compressed has pc_inc=%03b (expected 010)", v012476D0_0;
+T_1.1 ;
+    %movi 8, 5243027, 32;
+    %set/v v01247360_0, 8, 32;
+    %delay 10000, 0;
+    %load/v 8, v012476D0_0, 3;
+    %cmpi/u 8, 4, 3;
+    %jmp/0xz  T_1.2, 6;
+    %vpi_call 2 247 "$display", "PASS | Mixed: 32-bit has pc_inc=4";
+    %jmp T_1.3;
+T_1.2 ;
+    %vpi_call 2 249 "$display", "FAIL | Mixed: 32-bit has pc_inc=%03b (expected 100)", v012476D0_0;
+T_1.3 ;
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "idu_tb.v";
+    "idu.v";
