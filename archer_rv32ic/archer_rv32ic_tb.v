@@ -1,13 +1,13 @@
 `timescale 1ns/1ps
 
 module archer_rv32ic_tb;
-    reg         clk;
-    reg         rst_n;
+    reg clk;
+    reg rst_n;
     wire [31:0] imem_out;
 
     archer_rv32ic dut (
-        .clk     (clk),
-        .rst_n   (rst_n),
+        .clk (clk),
+        .rst_n (rst_n),
         .imem_out(imem_out)
     );
 
